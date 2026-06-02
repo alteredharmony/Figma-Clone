@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100vw;
+  height: 200vh;
+  overflow-x: none;
+}
+
+nav {
+  margin: 10px;
+  width: 100%;
+}
+
+.nav-one {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-two {
+  position: fixed;
+/*   display: flex;
+  justify-content: center;
+  align-items: center; */
+/*   width: 100%; */
+  left: 0;
+  right: 0;
+  width: fit-content;
+  margin: auto;
+  padding: 20px;
+  background-color: hsl(0, 0%, 100%, 0.4);
+  border-radius: 30px;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+
+
+.left {
+  font-size: 35px;
+  cursor: pointer;
+}
+
+.right {
+  margin-right: 20px;
+  background-color: rgb(72, 92, 17);
+  padding: 15px 30px 15px 20px;
+  color: white;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s linear;
+}
+
+.right:hover {
+  opacity: 0.7;
+}
+
+.right:hover::after {
+  top: 17px;
+}
+
+.right:hover::before {
+  top: 13.5px;
+}
+
+.right::after {
+  content: "";
+  position: absolute;
+  left: 105px;
+  top: 22px; 
+  width: 8px;
+  height: 2px;
+  background-color: white;
+  transform: rotate(-45deg);
+  transition: all 0.2s linear;
+}
+
+.right::before {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-right: 2px solid white;
+  border-top: 2px solid white;
+  left: 107px;
+  top: 18.5px;
+  transition: all 0.2s linear;
+}
+
+.nav-two ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 30px;
+  cursor: pointer;
+  
+}
+
+.nav-two li {
+  list-style-type: none;
+  font-weight: bold;
+}
+
+.nav-two li:hover {
+  opacity: 0.6;
+}
